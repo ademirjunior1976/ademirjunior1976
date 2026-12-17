@@ -1,66 +1,76 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=165&section=header&text=Ademir%20Miguel%20Evaristo%20Junior&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Backend%20Systems%20Specialist%20%26%20Architect%20%7C%20Oracle%20%26%20Java&descAlignY=62&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=165&section=header&text=Ademir%20Miguel%20Evaristo%20Junior&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Senior%20Oracle%20Systems%20Architect%20%7C%20PL%2FSQL%20%7C%20APEX%20%7C%20Java%20%7C%20Supply%20Chain&descAlignY=62&descSize=15" width="100%" />
 </div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/adejr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:ademirjunior@msn.com"><img src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=microsoftoutlook&logoColor=0078D4" /></a>
   <a href="https://github.com/ademirjunior1976"><img src="https://img.shields.io/badge/Bilca_Systems-0d1117?style=for-the-badge&logo=oracle&logoColor=F80000" /></a>
-  <a href="https://github.com/ademirjunior1976"><img src="https://img.shields.io/badge/Osasco,_SP_·_Brazil-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff" /></a>
+  <a href="https://github.com/ademirjunior1976"><img src="https://img.shields.io/badge/São_Paulo,_BR-0d1117?style=for-the-badge&logo=googlemaps&logoColor=58a6ff" /></a>
 </p>
 
 ---
 
-### 👨‍🚀 Sobre mim
-Arquiteto e Especialista Backend com **mais de 22 anos de experiência** projetando, sustentando e modernizando sistemas críticos de alta volumetria em **Oracle Database, PL/SQL, Java (OJVM), Oracle APEX e OCI**.
+### 👨‍💻 About Me
+**Senior Oracle Systems Architect** with **25+ years of experience** designing, developing, and integrating mission-critical enterprise systems across **Supply Chain, Logistics, Manufacturing, Procurement, and International Operations**.
 
-Atuei por **mais de 21 anos na Seara**, liderando a sustentação e evolução de sistemas corporativos de missão crítica em ambiente Oracle. Hoje, à frente da **Bilca Systems**, ajudo empresas a conectar o legado ao moderno de forma pragmática: mantendo CRUDs e interfaces declarativas em Oracle APEX/PL/SQL e usando **Java (in-database via OJVM ou microsserviços Spring Boot)** onde ele realmente agrega valor.
+I specialize in bridging enterprise legacy platforms with modern cloud-native and low-code architectures—combining **Oracle Database, PL/SQL, Forms/Reports, Pro*COBOL, and HP-UX** with **Oracle APEX, APEXlang, OJVM, Java, and OCI**.
 
-- 🎓 **Formação:** Bacharel em Ciência da Computação (**UNIVALI**) + **3 pós-graduações** na área de Tecnologia da Informação.
-- 🔭 **Construindo agora:** **SMART TRACE** — plataforma de rastreabilidade agroindustrial ponta a ponta em Oracle Database 26ai, Oracle APEX e OCI.
-- 🎤 **Comunidade & Talks:** Palestrante em comunidades como **SouJava** (*"Como injetar código Java no Oracle Database"*, Oracle SP), **Brasil JUG** e **GUOB**.
-- ✍️ **Autor técnico:** Séries e artigos práticos no LinkedIn sobre integração Java + Oracle, OJVM, tuning de banco de dados, concorrência e modernização de sistemas legados.
-
----
-
-### 💼 Experiência em Destaque
-
-| Período / Papel | Organização | Foco & Entregas |
-| :--- | :--- | :--- |
-| **Founder & Backend Architect** | **Bilca Systems** | Consultoria e arquitetura de software, modernização de rotinas legadas PL/SQL + Java, APIs REST, integração em nuvem (OCI) e desenvolvimento do produto **SMART TRACE**. |
-| **Systems Analyst (21+ anos)** | **Seara** | Sustentação e evolução de sistemas críticos de ERP/faturamento e processamento em lote de alto volume com **Oracle Database** e **Oracle Development Suite**. |
+- 🔭 **Currently Building:** **SMART TRACE** — end-to-end agro-industrial traceability platform powered by Oracle Database 26ai, Oracle APEX 26, OCI, and Java Spring Boot.
+- 🎤 **Community & Talks:** Speaker at **SouJava** (*"How to Inject Java Code into Oracle Database"*, Oracle SP), **Brasil JUG**, and **GUOB**.
+- ✍️ **Technical Writing:** Articles and series on OJVM, PL/SQL concurrency/tuning, legacy modernization (Strangler Fig, APIs), and Oracle + Java integration.
 
 ---
 
-### 🛠️ Stack por Propósito
+### 💼 Professional Experience
 
-| Camada | Tecnologias |
+| Period | Role | Company | Highlights |
+| :--- | :--- | :--- | :--- |
+| **Jan 2009 – Present** | **Senior Systems Analyst / Systems Architect** | **JBS S.A. / Seara Alimentos** | Architecture & evolution of enterprise systems (Oracle Forms 6/12, Reports, PL/SQL, APEX, APEXlang, Pro*COBOL, HP-UX). International integrations with **iScala & SQL Server** (Netherlands, Dubai, Saudi Arabia) and post-merger ERP integrations (Marfrig). |
+| **Nov 2008 – Jan 2009** | **Systems Analyst / Consultant** | **Wipro Technologies (Meta IT)** | Customization & enhancements for **Oracle Retail Merchandise System (ORMS)** using Forms 10g, Reports 10g, and PL/SQL for **B2W Group (Americanas)**. |
+| **Jul 2007 – Nov 2008** | **Systems Analyst / Consultant** | **STEC Informática** | Enterprise Oracle applications and consulting for **Bunge, Seara, and Cargill**, including **SOX-compliant** governance documentation. |
+| **2002 – 2008** | **Systems Analyst** | **Cargill Agrícola / Seara Alimentos** | Logistics, distribution, production, and warehousing systems with Oracle Forms/Reports 6, Designer, Pro*COBOL, and third-party tracking/routing integrations. |
+| **1999 – 2002** | **Programmer / Trainee** | **EloSoft · Aldri Atacadista · Bunge** | Early-career foundations in enterprise software development and IT operations. |
+
+---
+
+### 🛠️ Core Technical Stack
+
+| Layer | Technologies |
 | :--- | :--- |
-| **Database & Core** | ![Oracle](https://img.shields.io/badge/Oracle_Database_26ai/21c-F80000?style=flat-square&logo=oracle&logoColor=white) ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-2C3E50?style=flat-square) ![OJVM](https://img.shields.io/badge/Oracle_JVM_(OJVM)-EA2D2E?style=flat-square&logo=openjdk&logoColor=white) ![Performance](https://img.shields.io/badge/Performance_Tuning-1f6feb?style=flat-square) |
-| **Backend & APIs** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square) ![Batch](https://img.shields.io/badge/High--Volume_Batch-374151?style=flat-square) |
-| **Low-Code & Cloud** | ![Oracle APEX](https://img.shields.io/badge/Oracle_APEX_26-C74634?style=flat-square&logo=oracle&logoColor=white) ![OCI](https://img.shields.io/badge/Oracle_Cloud_(OCI)-F80000?style=flat-square&logo=oracle&logoColor=white) ![SQLcl](https://img.shields.io/badge/SQLcl_/_APEXlang-1f6feb?style=flat-square) |
-| **Ferramentas** | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![PL/SQL Developer](https://img.shields.io/badge/PL%2FSQL_Developer-2C3E50?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Oracle & Databases** | ![Oracle](https://img.shields.io/badge/Oracle_Database_26ai/21c-F80000?style=flat-square&logo=oracle&logoColor=white) ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-2C3E50?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Modernization & Low-Code** | ![Oracle APEX](https://img.shields.io/badge/Oracle_APEX_26-C74634?style=flat-square&logo=oracle&logoColor=white) ![APEXlang](https://img.shields.io/badge/APEXlang_/_SQLcl-1f6feb?style=flat-square) ![OCI](https://img.shields.io/badge/Oracle_Cloud_(OCI)-F80000?style=flat-square&logo=oracle&logoColor=white) ![SAP ABAP](https://img.shields.io/badge/SAP_ABAP_(Fund.)-0FAAFF?style=flat-square&logo=sap&logoColor=white) |
+| **Languages & Backend** | ![Java](https://img.shields.io/badge/Java_/_OJVM-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PrimeFaces](https://img.shields.io/badge/PrimeFaces-1f2937?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Enterprise & Legacy** | ![Oracle Forms](https://img.shields.io/badge/Oracle_Forms_&_Reports-C74634?style=flat-square) ![Designer](https://img.shields.io/badge/Oracle_Designer-2C3E50?style=flat-square) ![Pro*COBOL](https://img.shields.io/badge/Pro*COBOL-374151?style=flat-square) ![HP-UX](https://img.shields.io/badge/HP--UX_/_Shell_Script-0096D6?style=flat-square) |
 
 ---
 
-### 🚀 Projetos & Soluções em Destaque
+### 🚀 Featured Projects & Talks
 
-- **[SMART TRACE](https://github.com/ademirjunior1976?tab=repositories)** — Plataforma de rastreabilidade agroindustrial ponta a ponta construída com **Oracle Database 26ai**, **Oracle APEX 26**, **OCI** e serviços REST em **Java Spring Boot** para visualização de grafos da cadeia de suprimentos.
-- **[QR Code Generator in Oracle DB (OJVM + Google ZXing)](https://github.com/ademirjunior1976?tab=repositories)** — Compilação Java nativa no banco (`QRCodeGenerator` + `core-3.5.3.jar`) exposta via wrapper PL/SQL (`ojvm0001`), gerando QR Codes em PNG (`BLOB`) direto de queries SQL e reduzindo latência de rede.
-- **[Oracle UPSERT & Concurrency Benchmarks](https://github.com/ademirjunior1976?tab=repositories)** — Estudo empírico com planos de execução e benchmarks reais comparando 5 estratégias de UPSERT, *race conditions* e processamento em lote (`BULK COLLECT` + `FORALL`).
-
----
-
-### 🎤 Palestras & Publicações Recentes
-
-- 🎙️ **Como injetar código Java no Oracle Database** — Live-coding apresentado no encontro de **27 anos do SouJava** (realizado na Oracle em São Paulo, dez/2026), demonstrando `OJVM`, `loadjava` e PL/SQL Call Specifications na prática.
-- 📝 **Série Técnica: Java dentro do Oracle Database (5 partes)** — Da compilação no banco ao uso de Call Specs, `loadjava` e geração dinâmica de QR Codes.
-- 📝 **Estratégias de UPSERT, Concorrência e Batch no Oracle** — Análise baseada em métricas reais, traces e cenários de alta concorrência.
-- 📝 **Sistemas Legados & Modernização Pragmática** — Estratégias incrementais (Strangler Fig, APIs e PL/SQL) para evoluir sistemas críticos sem o risco de reescritas *Big Bang*.
+- **[SMART TRACE](https://github.com/ademirjunior1976?tab=repositories)** — End-to-end agro-industrial traceability platform built on **Oracle Database 26ai**, **Oracle APEX 26**, **OCI**, and **Java Spring Boot** REST services.
+- **[In-Database QR Code Generator (OJVM + ZXing)](https://github.com/ademirjunior1976?tab=repositories)** — Dynamic PNG (`BLOB`) QR code rendering directly from SQL queries using `loadjava`, PL/SQL Call Specs, and Google ZXing.
+- **[Oracle UPSERT & Concurrency Benchmarks](https://github.com/ademirjunior1976?tab=repositories)** — Empirical execution-plan and concurrency analysis comparing 5 UPSERT strategies and batch processing (`BULK COLLECT` + `FORALL`).
+- 🎙️ **Talk — "How to Inject Java Code into Oracle Database"** — Live coding at **SouJava's 27th Anniversary Meetup** (Oracle SP, Dec 2026).
 
 ---
 
-### 📊 Atividade no GitHub
+### 🎓 Education, Certifications & Languages
+
+- **Education**
+  - **MBA in Project Management** — IBMI *(2020)*
+  - **Postgraduate in Project & Portfolio Management** — FMU | FIAM-FAAM *(2020)*
+  - **Postgraduate in Information Technology** — FAVENI *(2021)*
+  - **Bachelor's Degree in Computer Science** — UNIVALI *(2006)*
+- **Certifications**
+  - **Oracle APEX Foundations** *(2026)*
+  - **Oracle Cloud Infrastructure (OCI) Foundations Associate** *(2025)*
+  - **IBM Artificial Intelligence Fundamentals** *(2025)*
+  - **GECT General English Certification Test (B2)** — IBMI *(2020)*
+- **Languages:** Portuguese *(Native / C2)* · English *(Upper-Intermediate / B2)* · Spanish *(Upper-Intermediate / B2)*
+
+---
+
+### 📊 GitHub Activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ademirjunior1976&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
