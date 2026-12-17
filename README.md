@@ -17,8 +17,8 @@
 I specialize in bridging enterprise legacy platforms with modern cloud-native and low-code architectures—combining **Oracle Database, PL/SQL, Forms/Reports, Pro*COBOL, and HP-UX** with **Oracle APEX, APEXlang, OJVM, Java, and OCI**.
 
 - 🔭 **Currently Building:** **SMART TRACE** — end-to-end agro-industrial traceability platform powered by Oracle Database 26ai, Oracle APEX 26, OCI, and Java Spring Boot.
-- 🎤 **Community & Talks:** Speaker at **SouJava** (*"How to Inject Java Code into Oracle Database"*, Oracle SP), **Brasil JUG**, and **GUOB**.
-- ✍️ **Technical Writing:** Articles and series on OJVM, PL/SQL concurrency/tuning, legacy modernization (Strangler Fig, APIs), and Oracle + Java integration.
+- 🎤 **Community & Talks:** Speaker at **SouJava**, **Brasil JUG**, **GUOB**, and **TDC**, sharing practical demos on OJVM, PL/SQL, and Oracle + Java integration.
+- ✍️ **Technical Writing:** Author of technical articles and series on LinkedIn covering in-database Java, concurrency, legacy modernization, and enterprise architecture.
 
 ---
 
@@ -45,12 +45,33 @@ I specialize in bridging enterprise legacy platforms with modern cloud-native an
 
 ---
 
-### 🚀 Featured Projects & Talks
+### 🚀 Featured Projects
 
-- **[SMART TRACE](https://github.com/ademirjunior1976?tab=repositories)** — End-to-end agro-industrial traceability platform built on **Oracle Database 26ai**, **Oracle APEX 26**, **OCI**, and **Java Spring Boot** REST services.
-- **[In-Database QR Code Generator (OJVM + ZXing)](https://github.com/ademirjunior1976?tab=repositories)** — Dynamic PNG (`BLOB`) QR code rendering directly from SQL queries using `loadjava`, PL/SQL Call Specs, and Google ZXing.
+- **[SMART TRACE](https://github.com/ademirjunior1976?tab=repositories)** — End-to-end agro-industrial traceability platform built on **Oracle Database 26ai**, **Oracle APEX 26**, **OCI**, and **Java Spring Boot** REST services for supply-chain graph rendering.
+- **[In-Database QR Code Generator (OJVM + ZXing)](https://github.com/ademirjunior1976?tab=repositories)** — Dynamic PNG (`BLOB`) QR code rendering directly from SQL queries using `loadjava`, PL/SQL Call Specs (`ojvm0001`), and Google ZXing (`core-3.5.3.jar`).
 - **[Oracle UPSERT & Concurrency Benchmarks](https://github.com/ademirjunior1976?tab=repositories)** — Empirical execution-plan and concurrency analysis comparing 5 UPSERT strategies and batch processing (`BULK COLLECT` + `FORALL`).
-- 🎙️ **Talk — "How to Inject Java Code into Oracle Database"** — Live coding at **SouJava's 27th Anniversary Meetup** (Oracle SP, Dec 2026).
+
+---
+
+### ✍️ Technical Articles (LinkedIn)
+
+| Article / Series | Topics Covered | Date |
+| :--- | :--- | :--- |
+| **[Legacy Software Systems & Pragmatic Modernization](https://www.linkedin.com/in/adejr/recent-activity/articles/)** | Business vs. technical legacy, Big Bang rewrite risks, Strangler Fig pattern, API wrapping, PL/SQL preservation, and AI-assisted comprehension. | Dec 2026 |
+| **[Java + Oracle Database in Fortune 500](https://www.linkedin.com/in/adejr/recent-activity/articles/)** | Why global enterprises rely on Oracle + Java, architectural trade-offs, pros/cons, and real-world coexistence patterns. | Nov 2026 |
+| **[5 UPSERT Strategies & Concurrency in Oracle Database](https://www.linkedin.com/in/adejr/recent-activity/articles/)** | Empirical benchmarks, execution plans, race conditions, and high-volume batch processing with `BULK COLLECT` + `FORALL`. | Sep 2026 |
+| **[Java Inside Oracle Database — 5-Part Technical Series](https://www.linkedin.com/in/adejr/recent-activity/articles/)** | Compiling Java source inside Oracle DB, `loadjava`, PL/SQL Call Specifications, OJVM fundamentals, and dynamic QR Code (`BLOB`) generation with ZXing. | Aug–Sep 2026 |
+
+---
+
+### 🎤 Presentations & Community Talks
+
+| Talk | Event / Community | Date | Summary |
+| :--- | :--- | :--- | :--- |
+| **Como injetar código Java no Oracle Database** | **SouJava (27th Anniversary Meetup @ Oracle SP)** | Dec 2026 | Live-coding session demonstrating native Java execution inside Oracle Database using **OJVM**, `loadjava`, PL/SQL Call Specifications, and dynamic QR Code generation. |
+| **Oracle Database & Java Integration** | **Brasil JUG** | 2026 | Community talk covering pragmatic coexistence between Java applications and Oracle Database routines in enterprise backends. |
+| **Oracle Database, OJVM & PL/SQL Modernization** | **GUOB (Grupo de Usuários Oracle do Brasil)** | 2026 | Technical session focused on modernizing legacy PL/SQL workloads and leveraging in-database Java where native SQL/PL/SQL falls short. |
+| **Enterprise Systems & Oracle + Java** | **TDC (The Developer's Conference)** | 2026 | Sharing real-world architecture lessons from mission-critical environments combining Oracle Database and Java. |
 
 ---
 
