@@ -12,12 +12,14 @@
 ---
 
 ### 👨‍💻 About Me
-**Senior Oracle Systems Architect** with **25+ years of experience** designing, developing, and integrating mission-critical enterprise systems across **Supply Chain, Logistics, Manufacturing, Procurement, and International Operations**.
+**Systems Specialist/Architect FullStack Oracle | PL/SQL | APEX | Java** with **25+ years of experience** designing, developing, and integrating mission-critical enterprise systems across **Supply Chain, Logistics, Manufacturing, Procurement, and International Operations**.
+
+I help devs working with Java & Oracle DB integrate PL/SQL with Java applications to build modern and maintainable systems | In God we trust
 
 I specialize in bridging enterprise legacy platforms with modern cloud-native and low-code architectures—combining **Oracle Database, PL/SQL, Forms/Reports, Pro*COBOL, and HP-UX** with **Oracle APEX, APEXlang, OJVM, Java, and OCI**.
 
 - 🔭 **Currently Building:** **SMART TRACE** — end-to-end agro-industrial traceability platform powered by Oracle Database 26ai, Oracle APEX 26, OCI, and Java Spring Boot.
-- 🎤 **Community & Talks:** Speaker at **SouJava**, **Brasil JUG**, **GUOB**, and **TDC**, sharing practical demos on OJVM, PL/SQL, and Oracle + Java integration.
+- 🎤 **Community & Talks:** Speaker at **SouJava**, **Brasil JUG**, **GUOB**, and **Java Amazonas**, sharing practical demos on OJVM, PL/SQL, and Oracle + Java integration.
 - ✍️ **Technical Writing:** Author of technical articles and series on LinkedIn covering in-database Java, concurrency, legacy modernization, and enterprise architecture.
 
 ---
@@ -68,10 +70,9 @@ I specialize in bridging enterprise legacy platforms with modern cloud-native an
 
 | Talk | Event / Community | Date | Summary |
 | :--- | :--- | :--- | :--- |
-| **Como injetar código Java no Oracle Database** | **SouJava (27th Anniversary Meetup @ Oracle SP)** | Dec 2026 | Live-coding session demonstrating native Java execution inside Oracle Database using **OJVM**, `loadjava`, PL/SQL Call Specifications, and dynamic QR Code generation. |
-| **Oracle Database & Java Integration** | **Brasil JUG** | 2026 | Community talk covering pragmatic coexistence between Java applications and Oracle Database routines in enterprise backends. |
-| **Oracle Database, OJVM & PL/SQL Modernization** | **GUOB (Grupo de Usuários Oracle do Brasil)** | 2026 | Technical session focused on modernizing legacy PL/SQL workloads and leveraging in-database Java where native SQL/PL/SQL falls short. |
-| **Enterprise Systems & Oracle + Java** | **TDC (The Developer's Conference)** | 2026 | Sharing real-world architecture lessons from mission-critical environments combining Oracle Database and Java. |
+| **Como injetar código Java no Oracle Database** | **SouJava JUG (27th Anniversary Meetup @ Oracle SP)** | Dec 2026 | Live-coding session demonstrating native Java execution inside Oracle Database using **OJVM**, `loadjava`, PL/SQL Call Specifications, and dynamic QR Code generation. |
+| **Como injetar código Java no Oracle Database** | **Brasil JUG** | 2026 | Community talk covering pragmatic coexistence between Java applications and Oracle Database routines in enterprise backends. |
+| **Como injetar código Java no Oracle Database** | **JUG Java Amazonas** | 2026 | Sharing real-world architecture lessons from mission-critical environments combining Oracle Database and Java. |
 
 ---
 
